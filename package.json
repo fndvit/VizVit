@@ -1,6 +1,6 @@
 {
 	"name": "@vit-foundation/vizvit",
-	"version": "0.0.3",
+	"version": "0.0.4",
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build && npm run prepack",
@@ -34,7 +34,7 @@
 	},
 	"dependencies": {
 		"@vit-foundation/vizvit-chart": "^0.0.2",
-		"@vit-foundation/vizvit-core": "^0.0.3"
+		"@vit-foundation/vizvit-core": "^0.0.4"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^1.4.0",
